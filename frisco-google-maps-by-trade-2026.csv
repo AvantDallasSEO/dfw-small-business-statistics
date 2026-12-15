@@ -1,0 +1,31 @@
+trade,listings_checked,sponsored_skipped,avg_rating_top20,median_reviews_top20,median_reviews_top3,fewest_reviews_in_top3,unrated_in_top20
+auto repair shop,20,2,4.63,564,750,534,0
+carpet cleaning,20,2,4.67,43,99,90,0
+chiropractor,20,2,4.93,158,152,137,0
+cpa,20,2,4.72,20.5,77,13,0
+dentist,20,2,4.86,441.5,934,364,0
+dumpster rental,20,2,4.86,22,9,0,5
+electrician,20,2,4.72,78.5,581,364,0
+family law attorney,20,2,4.66,34.5,88,13,0
+fence company,20,2,4.79,123,102,87,0
+foundation repair,20,2,4.87,61,41,12,0
+garage door repair,20,2,4.88,78.5,94,47,2
+hair salon,20,2,4.8,199.5,285,111,0
+handyman,20,2,4.87,69,430,68,2
+house cleaning service,20,2,4.81,31,99,29,1
+house painter,20,2,4.85,76.5,46,2,0
+hvac company,20,2,4.9,111,1119,781,2
+insurance agency,20,2,4.94,115,125,112,0
+landscaping company,20,2,4.79,76,93,42,0
+med spa,20,2,4.91,123.5,234,106,0
+moving company,20,2,4.8,172,387,269,0
+orthodontist,20,2,4.94,352,266,130,0
+personal injury lawyer,20,2,4.95,77.5,265,69,0
+pest control,20,2,4.92,309.5,1344,1204,1
+physical therapist,20,2,4.9,120,111,83,0
+plumber,20,2,4.88,304.5,1466,1093,0
+pool builder,20,2,4.74,39.5,59,0,1
+real estate agent,20,0,4.97,40.5,95,47,0
+roofer,20,2,4.96,125.5,124,13,0
+tree service,20,2,4.84,38,19,13,0
+veterinarian,20,2,4.75,331,357,121,0
